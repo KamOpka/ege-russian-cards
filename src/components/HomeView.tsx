@@ -146,10 +146,7 @@ export function HomeView({
                 <span className="task-pill">{meta.shortTitle}</span>
                 <span className="task-count">{stats.total}</span>
               </div>
-              <div>
-                <div className="task-title">{meta.title}</div>
-                <div className="task-subtitle">{meta.subtitle}</div>
-              </div>
+              <div className="task-title">{meta.title}</div>
               <div className="progress-track">
                 <div className="progress-fill" style={{ width: `${pct}%` }} />
               </div>

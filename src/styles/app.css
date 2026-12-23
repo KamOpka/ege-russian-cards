@@ -294,17 +294,11 @@ input {
 }
 
 .task-title {
-  font-size: 1rem;
+  font-size: 1.06rem;
   font-weight: 700;
   letter-spacing: -0.015em;
-  line-height: 1.2;
-}
-
-.task-subtitle {
-  font-size: 0.76rem;
-  color: var(--text-muted);
   line-height: 1.25;
-  min-height: 2.5em;
+  margin-top: 2px;
 }
 
 .progress-track {
@@ -509,6 +503,21 @@ input {
   color: var(--text-muted);
   font-weight: 500;
   margin-bottom: 12px;
+}
+
+.choice-prompt {
+  font-size: clamp(1.45rem, 6.2vw, 2.1rem);
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  margin-top: 8px;
+}
+
+.choice-prompt.is-fallback {
+  font-size: clamp(1.15rem, 4.8vw, 1.45rem);
+  font-weight: 700;
+  color: var(--text-muted);
 }
 
 .card-context {

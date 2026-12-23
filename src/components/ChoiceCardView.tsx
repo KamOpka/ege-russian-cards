@@ -32,7 +32,7 @@ export function ChoiceCardView({
           <span>{card.category ?? ''}</span>
         </div>
 
-        <div className="card-prompt" style={{ marginBottom: 4 }}>
+        <div className={card.prompt ? 'choice-prompt' : 'choice-prompt is-fallback'}>
           {card.prompt ?? 'Выберите правильный вариант'}
         </div>
 
