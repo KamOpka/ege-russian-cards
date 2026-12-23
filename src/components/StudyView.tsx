@@ -226,7 +226,10 @@ export function StudyView({
         </div>
       )}
 
-      <div className="card-stage" key={`${currentCard.id}-${index}`}>
+      <div
+        className={`card-stage kind-${currentCard.kind} ${answered && !isCorrect ? 'has-mistake' : ''}`}
+        key={`${currentCard.id}-${index}`}
+      >
         {currentCard.kind === 'stress' && (
           <StressCardView
             card={currentCard as StressCard}
