@@ -1,0 +1,83 @@
+:root {
+  --font-sans: system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --transition-fast: 140ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-base: 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f6f9;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #e9edf3;
+  --bg-hover: #dfe5ee;
+  --border: rgba(15, 23, 42, 0.09);
+  --border-strong: rgba(15, 23, 42, 0.16);
+  --text: #0f172a;
+  --text-muted: #526074;
+  --text-soft: #7b8798;
+
+  --accent: #0f172a;
+  --accent-text: #ffffff;
+  --primary: #10b981;
+  --primary-strong: #059669;
+  --primary-soft: rgba(16, 185, 129, 0.12);
+
+  --ok: #15803d;
+  --ok-bg: rgba(22, 163, 74, 0.13);
+  --ok-border: rgba(22, 163, 74, 0.45);
+  --ok-solid: #16a34a;
+
+  --err: #b91c1c;
+  --err-bg: rgba(220, 38, 38, 0.12);
+  --err-border: rgba(220, 38, 38, 0.45);
+  --err-solid: #dc2626;
+
+  --warn: #b45309;
+  --warn-bg: rgba(217, 119, 6, 0.12);
+  --warn-border: rgba(217, 119, 6, 0.4);
+
+  --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.12);
+  --backdrop: rgba(15, 23, 42, 0.42);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b0f17;
+  --bg-elevated: #141b28;
+  --bg-subtle: #1c2536;
+  --bg-hover: #253147;
+  --border: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.24);
+  --text: #f1f5f9;
+  --text-muted: #9aa7b8;
+  --text-soft: #6b788b;
+
+  --accent: #f1f5f9;
+  --accent-text: #0b0f17;
+  --primary: #34d399;
+  --primary-strong: #10b981;
+  --primary-soft: rgba(52, 211, 153, 0.14);
+
+  --ok: #4ade80;
+  --ok-bg: rgba(34, 197, 94, 0.16);
+  --ok-border: rgba(74, 222, 128, 0.5);
+  --ok-solid: #16a34a;
+
+  --err: #f87171;
+  --err-bg: rgba(239, 68, 68, 0.16);
+  --err-border: rgba(248, 113, 113, 0.5);
+  --err-solid: #dc2626;
+
+  --warn: #fbbf24;
+  --warn-bg: rgba(245, 158, 11, 0.16);
+  --warn-border: rgba(251, 191, 36, 0.45);
+
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.28), 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.55);
+  --backdrop: rgba(0, 0, 0, 0.65);
+}
